@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Detail — SAINT CULT | Accra, Ghana</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    <span><span class="aura-dot"></span> SAINT CULT — ACCRA, GHANA</span>
+    <span>&bull;</span>
+    <span>ALL COLLECTION TEES: GH₵ 100.00</span>
+    <span>&bull;</span>
+    <a href="https://wa.me/233201321499" target="_blank" rel="noopener">WHATSAPP / CALL: 0201321499</a>
+    <span>&bull;</span>
+    <span>SNAPCHAT: SAINT.ANDREW</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo-link">
+        <img src="saint4..jpeg" alt="SAINT CULT Official Logo" class="brand-logo-img">
+        <div class="brand-wordmark">
+          <strong>SAINT CULT</strong>
+          <span>ACCRA &bull; GHANA</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link active">Shop</a>
+        <a href="lookbook.html" class="nav-link">Lookbook</a>
+        <a href="about.html" class="nav-link">About &amp; Wholesale</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="checkout.html" class="nav-link">Checkout</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger js-open-cart" aria-label="Open Shopping Bag">
+          <span>Bag</span>
+          <span class="cart-count-badge js-cart-count">0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="shop.html" class="nav-link active">Shop</a>
+    <a href="lookbook.html" class="nav-link">Lookbook</a>
+    <a href="about.html" class="nav-link">About &amp; Wholesale</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="checkout.html" class="nav-link">Checkout</a>
+  </nav>
+
+  <main>
+    <section class="section-light section-pad">
+      <div class="container">
+        <div class="breadcrumb" style="color: var(--text-dark-muted);">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="shop.html">Shop</a>
+          <span>/</span>
+          <span id="pdp-breadcrumb-name">Garment</span>
+        </div>
+
+        <div class="pdp-grid" id="pdp-container"></div>
+      </div>
+    </section>
+
+    <section class="section-dark section-pad-sm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="mono-label">Complete The Rotation</div>
+            <h2 class="display-title">More From The Drop</h2>
+          </div>
+          <a href="shop.html" class="btn btn-outline-white btn-sm">All Garments</a>
+        </div>
+        <div class="product-grid" id="pdp-related-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo-link" style="margin-bottom: 16px;">
+            <img src="saint4..jpeg" alt="SAINT CULT Logo" class="brand-logo-img">
+            <div class="brand-wordmark">
+              <strong>SAINT CULT</strong>
+              <span>ACCRA &bull; GHANA</span>
+            </div>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 320px;">
+            Official streetwear label rooted in Accra, Ghana. Engineered in black, white, and cobalt aura energy.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop Catalog</a>
+            <a href="lookbook.html">Lookbook Gallery</a>
+            <a href="about.html">About &amp; Wholesale</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <div class="footer-links">
+            <a href="checkout.html">Checkout &amp; Orders</a>
+            <a href="contact.html">Contact &amp; Location</a>
+            <a href="product.html?id=aura-cult-tee">Size &amp; Fit Guide</a>
+            <a href="about.html#wholesale">Wholesale Inquiries</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Accra HQ &amp; Direct</h4>
+          <div class="footer-links" style="color: var(--text-muted);">
+            <span>Location: Accra, Ghana</span>
+            <a href="tel:+233201321499">Call: 0201321499</a>
+            <a href="https://wa.me/233201321499" target="_blank" rel="noopener">WhatsApp: 0201321499</a>
+            <span>Snapchat: saint.andrew</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 SAINT CULT. All Rights Reserved.</span>
+        <span>Accra, Ghana &bull; Official Storefront</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/store.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id') || PRODUCTS[0].id;
+      const product = PRODUCTS.find((p) => p.id === id) || PRODUCTS[0];
+
+      document.title = `${product.name} — SAINT CULT`;
+      document.getElementById('pdp-breadcrumb-name').textContent = product.shortName;
+
+      let selectedSize = 'L';
+      let quantity = 1;
+
+      const container = document.getElementById('pdp-container');
+      container.innerHTML = `
+        <div class="pdp-gallery">
+          <img src="${product.image}" alt="${product.name}">
+          <span class="product-badge">${product.drop} &bull; FRONT &amp; BACK VIEW</span>
+        </div>
+
+        <div class="pdp-details">
+          <div class="mono-label">${product.sku} // ${product.colorway} Edition</div>
+          <h1 class="display-title">${product.name}</h1>
+          <div class="pdp-price">${formatPrice(product.price)}</div>
+          <p style="color: #333; margin-bottom: 24px;">${product.description}</p>
+
+          <div style="margin-bottom: 22px;">
+            <div style="font-family:var(--font-mono); font-size:0.74rem; font-weight:700; text-transform:uppercase; margin-bottom:10px;">
+              Select Size
+            </div>
+            <div class="size-pills" id="pdp-size-pills">
+              ${product.sizes
+                .map(
+                  (sz) =>
+                    `<button type="button" class="size-pill ${sz === selectedSize ? 'selected' : ''}" data-size="${sz}" style="min-width:48px; height:42px;">${sz}</button>`
+                )
+                .join('')}
+            </div>
+          </div>
+
+          <div class="pdp-buy-row">
+            <div class="qty-stepper">
+              <button type="button" id="pdp-qty-dec" aria-label="Decrease quantity">-</button>
+              <span id="pdp-qty-val">1</span>
+              <button type="button" id="pdp-qty-inc" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="btn btn-black" id="pdp-add-btn" style="flex:1;">Add To Bag — ${formatPrice(product.price)}</button>
+          </div>
+
+          <button type="button" class="btn btn-outline-black btn-full" id="pdp-buy-now">Buy Now &amp; Proceed To Checkout</button>
+
+          <div class="pdp-specs">
+            <div class="pdp-spec-row"><span>Fabric</span><strong>${product.fabric}</strong></div>
+            <div class="pdp-spec-row"><span>Fit</span><strong>${product.fit}</strong></div>
+            <div class="pdp-spec-row"><span>Front Graphic</span><strong style="text-align:right; max-width:65%;">${product.frontDetail}</strong></div>
+            <div class="pdp-spec-row"><span>Back Graphic</span><strong style="text-align:right; max-width:65%;">${product.backDetail}</strong></div>
+            <div class="pdp-spec-row"><span>Dispatch</span><strong>Accra, Ghana &amp; Nationwide</strong></div>
+          </div>
+        </div>
+      `;
+
+      const sizeBtns = container.querySelectorAll('#pdp-size-pills .size-pill');
+      sizeBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          sizeBtns.forEach((b) => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          selectedSize = btn.getAttribute('data-size');
+        });
+      });
+
+      const qtyVal = document.getElementById('pdp-qty-val');
+      const addBtn = document.getElementById('pdp-add-btn');
+      const syncQtyUI = () => {
+        qtyVal.textContent = quantity;
+        addBtn.textContent = `Add To Bag — ${formatPrice(product.price * quantity)}`;
+      };
+      document.getElementById('pdp-qty-dec').addEventListener('click', () => {
+        if (quantity > 1) {
+          quantity--;
+          syncQtyUI();
+        }
+      });
+      document.getElementById('pdp-qty-inc').addEventListener('click', () => {
+        quantity++;
+        syncQtyUI();
+      });
+
+      addBtn.addEventListener('click', () => {
+        addToCart(product.id, selectedSize, quantity);
+      });
+
+      document.getElementById('pdp-buy-now').addEventListener('click', () => {
+        addToCart(product.id, selectedSize, quantity);
+        window.location.href = 'checkout.html';
+      });
+
+      const related = PRODUCTS.filter((p) => p.id !== product.id);
+      const relatedGrid = document.getElementById('pdp-related-grid');
+      relatedGrid.innerHTML = related.map(renderProductCard).join('');
+      bindProductCardEvents(relatedGrid);
+    });
+  </script>
+</body>
+</html>

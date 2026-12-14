@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout &amp; Purchase — SAINT CULT | Accra, Ghana</title>
+  <meta name="description" content="Complete your SAINT CULT order online. Pay via Mobile Money or Cash on Delivery in Accra, Ghana.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    <span><span class="aura-dot"></span> SAINT CULT — ACCRA, GHANA</span>
+    <span>&bull;</span>
+    <span>ALL COLLECTION TEES: GH₵ 100.00</span>
+    <span>&bull;</span>
+    <a href="https://wa.me/233201321499" target="_blank" rel="noopener">WHATSAPP / CALL: 0201321499</a>
+    <span>&bull;</span>
+    <span>SNAPCHAT: SAINT.ANDREW</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo-link">
+        <img src="saint4..jpeg" alt="SAINT CULT Official Logo" class="brand-logo-img">
+        <div class="brand-wordmark">
+          <strong>SAINT CULT</strong>
+          <span>ACCRA &bull; GHANA</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="lookbook.html" class="nav-link">Lookbook</a>
+        <a href="about.html" class="nav-link">About &amp; Wholesale</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="checkout.html" class="nav-link active">Checkout</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger js-open-cart" aria-label="Open Shopping Bag">
+          <span>Bag</span>
+          <span class="cart-count-badge js-cart-count">0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="shop.html" class="nav-link">Shop</a>
+    <a href="lookbook.html" class="nav-link">Lookbook</a>
+    <a href="about.html" class="nav-link">About &amp; Wholesale</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="checkout.html" class="nav-link active">Checkout</a>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="shop.html">Shop</a>
+          <span>/</span>
+          <span>Checkout</span>
+        </div>
+        <div class="mono-label">Order Dispatch // Accra &amp; Nationwide</div>
+        <h1 class="display-title">Checkout</h1>
+        <p style="color: var(--text-muted); max-width: 600px;">
+          Complete your purchase below. Orders are verified immediately through our Accra dispatch line (<strong>0201321499</strong>).
+        </p>
+      </div>
+    </section>
+
+    <section class="section-light section-pad">
+      <div class="container">
+        <div id="checkout-empty-state" style="display:none; text-align:center; padding: 56px 24px; border: 1px solid var(--border-light-strong);">
+          <div class="mono-label" style="margin-bottom: 12px;">Bag Empty</div>
+          <h2 class="display-title" style="font-size: 2rem; margin-bottom: 14px;">No Garments In Your Bag</h2>
+          <p style="color: var(--text-dark-muted); max-width: 460px; margin: 0 auto 24px;">
+            Browse our debut collection tees (GH₵ 100.00 each) and add your preferred size before checking out.
+          </p>
+          <a href="shop.html" class="btn btn-black">Browse Collection</a>
+        </div>
+
+        <div id="checkout-confirmation" class="checkout-confirm-box" style="display:none;">
+          <div class="mono-label" style="color: var(--accent-blue);">Order Placed</div>
+          <h2 class="display-title" style="font-size: 2.3rem; margin: 10px 0 12px;">Thank You For Joining The Cult</h2>
+          <p id="confirm-order-meta" style="font-family: var(--font-mono); font-size: 0.9rem; margin-bottom: 24px;"></p>
+          <div id="confirm-order-details" style="border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light); padding: 20px 0; margin-bottom: 24px;"></div>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="#" id="confirm-whatsapp-btn" target="_blank" rel="noopener" class="btn btn-black">Confirm &amp; Pay via WhatsApp (0201321499)</a>
+            <a href="shop.html" class="btn btn-outline-black">Continue Shopping</a>
+          </div>
+        </div>
+
+        <div class="checkout-grid" id="checkout-main-grid">
+          <form class="form-panel" id="checkout-form">
+            <div class="mono-label" style="margin-bottom: 8px;">01 // Customer &amp; Delivery</div>
+            <h2 class="display-title" style="font-size: 1.5rem; margin-bottom: 22px;">Shipping Details</h2>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="co-name">Full Name *</label>
+                <input type="text" id="co-name" class="form-control" required placeholder="e.g. Kwame Boateng">
+              </div>
+              <div class="form-group">
+                <label for="co-phone">Phone / WhatsApp Number *</label>
+                <input type="tel" id="co-phone" class="form-control" required placeholder="020 / 024 / 055 XXX XXXX">
+              </div>
+              <div class="form-group full">
+                <label for="co-delivery">Delivery Option *</label>
+                <select id="co-delivery" class="form-control">
+                  <option value="25" data-label="Accra Same-Day Dispatch Rider">Accra Same-Day Dispatch Rider — GH₵ 25.00</option>
+                  <option value="0" data-label="Accra Pickup (Coordinate via 0201321499)">Accra Studio Pickup — Free (GH₵ 0.00)</option>
+                  <option value="45" data-label="Nationwide Ghana Courier (Kumasi, Takoradi, etc.)">Nationwide Ghana Courier — GH₵ 45.00</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="co-address">Delivery Location / Landmark (Accra or City) *</label>
+                <input type="text" id="co-address" class="form-control" required placeholder="e.g. East Legon, near A&amp;C Mall, Accra">
+              </div>
+              <div class="form-group full">
+                <label for="co-notes">Order Notes (Optional)</label>
+                <input type="text" id="co-notes" class="form-control" placeholder="Preferred drop-off time or Snapchat handle">
+              </div>
+            </div>
+
+            <div class="mono-label" style="margin: 28px 0 12px;">02 // Payment Method</div>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              <label class="payment-option">
+                <input type="radio" name="payment" value="MTN Mobile Money / Telecel Cash (0201321499)" checked>
+                <div>
+                  <strong>Mobile Money (MTN MoMo / Telecel Cash)</strong>
+                  <div style="font-size:0.82rem; color: var(--text-dark-muted);">Instant verification with 0201321499</div>
+                </div>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="Cash on Delivery (Accra Only)">
+                <div>
+                  <strong>Cash on Delivery (Accra Only)</strong>
+                  <div style="font-size:0.82rem; color: var(--text-dark-muted);">Pay dispatch rider upon inspecting your order</div>
+                </div>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-black btn-full" style="margin-top: 26px;">Place Order Now</button>
+          </form>
+
+          <aside class="summary-box">
+            <div class="mono-label" style="margin-bottom: 10px;">Order Summary</div>
+            <h3 class="display-title" style="font-size: 1.35rem; margin-bottom: 18px;">Your Bag</h3>
+            <div id="checkout-items-list" style="display:flex; flex-direction:column; gap:14px; margin-bottom:18px;"></div>
+
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="co-subtotal">GH₵ 0.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Delivery</span>
+              <span id="co-shipping">GH₵ 25.00</span>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Total</span>
+              <span id="co-total">GH₵ 0.00</span>
+            </div>
+
+            <p style="font-size: 0.78rem; color: var(--text-dark-muted); margin-top: 14px;">
+              Need help before paying? Call or WhatsApp <strong>0201321499</strong> or snap <strong>saint.andrew</strong>.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo-link" style="margin-bottom: 16px;">
+            <img src="saint4..jpeg" alt="SAINT CULT Logo" class="brand-logo-img">
+            <div class="brand-wordmark">
+              <strong>SAINT CULT</strong>
+              <span>ACCRA &bull; GHANA</span>
+            </div>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 320px;">
+            Official streetwear label rooted in Accra, Ghana. Engineered in black, white, and cobalt aura energy.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop Catalog</a>
+            <a href="lookbook.html">Lookbook Gallery</a>
+            <a href="about.html">About &amp; Wholesale</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <div class="footer-links">
+            <a href="checkout.html">Checkout &amp; Orders</a>
+            <a href="contact.html">Contact &amp; Location</a>
+            <a href="product.html?id=aura-cult-tee">Size &amp; Fit Guide</a>
+            <a href="about.html#wholesale">Wholesale Inquiries</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Accra HQ &amp; Direct</h4>
+          <div class="footer-links" style="color: var(--text-muted);">
+            <span>Location: Accra, Ghana</span>
+            <a href="tel:+233201321499">Call: 0201321499</a>
+            <a href="https://wa.me/233201321499" target="_blank" rel="noopener">WhatsApp: 0201321499</a>
+            <span>Snapchat: saint.andrew</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 SAINT CULT. All Rights Reserved.</span>
+        <span>Accra, Ghana &bull; Official Storefront</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/store.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const emptyState = document.getElementById('checkout-empty-state');
+      const mainGrid = document.getElementById('checkout-main-grid');
+      const confirmBox = document.getElementById('checkout-confirmation');
+      const deliverySelect = document.getElementById('co-delivery');
+      const itemsList = document.getElementById('checkout-items-list');
+
+      function renderCheckoutSummary() {
+        if (confirmBox.style.display === 'block') return;
+        const cart = getCart();
+        if (cart.length === 0) {
+          emptyState.style.display = 'block';
+          mainGrid.style.display = 'none';
+          return;
+        }
+        emptyState.style.display = 'none';
+        mainGrid.style.display = 'grid';
+
+        itemsList.innerHTML = cart
+          .map(
+            (item, idx) => `
+            <div style="display:grid; grid-template-columns:56px 1fr auto; gap:12px; align-items:center; padding-bottom:12px; border-bottom:1px solid var(--border-light);">
+              <img src="${item.image}" alt="${item.name}" style="width:56px; height:72px; object-fit:cover; background:#000;">
+              <div>
+                <strong style="font-size:0.88rem; display:block;">${item.name}</strong>
+                <span style="font-family:var(--font-mono); font-size:0.72rem; color:var(--text-dark-muted);">Size ${item.size} &times; ${item.qty}</span>
+              </div>
+              <div style="text-align:right;">
+                <strong style="font-family:var(--font-mono); font-size:0.86rem; display:block;">${formatPrice(item.price * item.qty)}</strong>
+                <button type="button" onclick="removeCartItem(${idx})" style="font-family:var(--font-mono); font-size:0.68rem; text-decoration:underline;">Remove</button>
+              </div>
+            </div>
+          `
+          )
+          .join('');
+
+        const { subtotal } = getCartTotals();
+        const shipping = Number(deliverySelect.value || 0);
+        const total = subtotal + shipping;
+
+        document.getElementById('co-subtotal').textContent = formatPrice(subtotal);
+        document.getElementById('co-shipping').textContent = formatPrice(shipping);
+        document.getElementById('co-total').textContent = formatPrice(total);
+      }
+
+      window.renderCheckoutSummary = renderCheckoutSummary;
+      deliverySelect.addEventListener('change', renderCheckoutSummary);
+      renderCheckoutSummary();
+
+      document.getElementById('checkout-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const cart = getCart();
+        if (cart.length === 0) return;
+
+        const name = document.getElementById('co-name').value.trim();
+        const phone = document.getElementById('co-phone').value.trim();
+        const address = document.getElementById('co-address').value.trim();
+        const notes = document.getElementById('co-notes').value.trim();
+        const deliveryOpt = deliverySelect.options[deliverySelect.selectedIndex];
+        const deliveryLabel = deliveryOpt.getAttribute('data-label');
+        const shipping = Number(deliverySelect.value || 0);
+        const payment = document.querySelector('input[name="payment"]:checked').value;
+        const { subtotal } = getCartTotals();
+        const total = subtotal + shipping;
+        const orderRef = 'SC-' + Math.floor(100000 + Math.random() * 900000);
+
+        const itemLines = cart
+          .map((i) => `- ${i.name} (Size ${i.size}) x${i.qty} = ${formatPrice(i.price * i.qty)}`)
+          .join('\n');
+
+        const waMessage = encodeURIComponent(
+          `NEW SAINT CULT ORDER (${orderRef})\n\nItems:\n${itemLines}\n\nSubtotal: ${formatPrice(subtotal)}\nDelivery (${deliveryLabel}): ${formatPrice(shipping)}\nTotal: ${formatPrice(total)}\n\nCustomer: ${name}\nPhone: ${phone}\nAddress: ${address}\nPayment: ${payment}${notes ? `\nNotes: ${notes}` : ''}`
+        );
+
+        document.getElementById('confirm-order-meta').textContent = `Reference: ${orderRef} • Customer: ${name} (${phone}) • Location: ${address}`;
+        document.getElementById('confirm-order-details').innerHTML = `
+          ${cart
+            .map(
+              (i) =>
+                `<div class="summary-row"><span>${i.name} (Size ${i.size} &times; ${i.qty})</span><strong>${formatPrice(i.price * i.qty)}</strong></div>`
+            )
+            .join('')}
+          <div class="summary-row"><span>Delivery (${deliveryLabel})</span><span>${formatPrice(shipping)}</span></div>
+          <div class="summary-row"><span>Payment Method</span><span>${payment}</span></div>
+          <div class="summary-row summary-total"><span>Total Payable</span><span>${formatPrice(total)}</span></div>
+        `;
+        document.getElementById('confirm-whatsapp-btn').href = `https://wa.me/233201321499?text=${waMessage}`;
+
+        mainGrid.style.display = 'none';
+        confirmBox.style.display = 'block';
+        clearCart();
+        showToast(`Order ${orderRef} placed!`);
+      });
+    });
+  </script>
+</body>
+</html>
